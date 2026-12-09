@@ -39,7 +39,7 @@ Total: **253,120** lines of code across **1901** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,940 · **Forks**: 451 · **Open issues**: 118 · **Contributors**: 28
+- **Stars**: 4,942 · **Forks**: 451 · **Open issues**: 118 · **Contributors**: 28
 
 ## Totals (cumulative)
 
@@ -49,12 +49,12 @@ Total: **253,120** lines of code across **1901** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-11 | 0 | 1 | 4 | 0 | 6 | 1 |
-| 360d | 2025-12-13 | 27 | 391 | 12 | 23 | 11 | 1412 |
-| last720d | 2024-12-18 | 27 | 559 | 12 | 107 | 11 | 3097 |
+| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-12 | 0 | 1 | 4 | 0 | 6 | 1 |
+| 360d | 2025-12-14 | 27 | 391 | 12 | 23 | 11 | 1412 |
+| last720d | 2024-12-19 | 27 | 559 | 12 | 107 | 11 | 3097 |
 
 ## Improve this data
 
@@ -65,4 +65,4 @@ Install metadata for byterover-cli lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T13:12:56Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:49:47Z._
